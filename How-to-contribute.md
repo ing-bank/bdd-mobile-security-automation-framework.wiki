@@ -15,4 +15,4 @@ The process is the follow:
 
 * __Push__ the new feature on your current branch
 
-* __Create a Pull request__ on master inserting title and description.
+* __Create a merge request__ on master inserting title and description.
